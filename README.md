@@ -7,7 +7,7 @@ A collection of eight introductory **ARM assembly programs** for the LPC2148 mic
 ![LPC2148](https://img.shields.io/badge/Microcontroller-LPC2148-03234B?style=flat-square)
 ![Keil](https://img.shields.io/badge/IDE-Keil%20µVision-00A98F?style=flat-square)
 
-## 🧩 Programs
+## Programs
 
 | File | What it does | Key instructions | Result |
 |------|--------------|------------------|--------|
@@ -22,7 +22,7 @@ A collection of eight introductory **ARM assembly programs** for the LPC2148 mic
 
 The values above come from the sample data in each file. Change the `DCD` / `EQU` values to test other inputs.
 
-## 🧠 Concepts Covered
+## Concepts Covered
 
 - ARM assembly structure: `AREA`, `ENTRY`, `DCD`, `DCB`, `EQU`, `END`
 - Load/store architecture and post-indexed addressing for walking through arrays
@@ -32,14 +32,14 @@ The values above come from the sample data in each file. Change the `DCD` / `EQU
 - Subroutines with `BL` and `BX LR`
 - Decimal, hexadecimal, and BCD representation
 
-## 🛠️ Tools
+## Tools
 
 - **Language:** ARM assembly (ARM state)
 - **Microcontroller:** LPC2148
 - **Core:** ARM7TDMI-S
 - **IDE / simulator:** Keil µVision
 
-## 🚀 Getting Started
+## Getting Started
 
 1. Clone the repository:
    ```bash
@@ -55,7 +55,7 @@ The values above come from the sample data in each file. Change the `DCD` / `EQU
 
 Each program ends in an infinite loop (`HERE B HERE`). When you reach it, the computation is finished.
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```
 ARMAssembly/
@@ -70,6 +70,6 @@ ARMAssembly/
 └── README.md
 ```
 
-## ⚖️ License
+## License
 
 This project is licensed under the GNU Affero General Public License v3.0 (AGPL-3.0). See the [LICENSE](LICENSE) file for details.
